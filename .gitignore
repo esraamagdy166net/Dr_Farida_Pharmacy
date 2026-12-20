@@ -1,0 +1,15 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and local runtime data
+node_modules/
+.npm/
+*.log
+uploads/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Farida Farmacy | صيدلية فريدة — دمياط الجديدة</title><meta name="description" content="صيدلية د/ فريدة في دمياط الجديدة — خدمة 24 ساعة: أدوية، فيتامينات، عناية بالبشرة والشعر ومنتجات الأطفال.">
+<link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/uiux-redesign.css"></head>
+<body>
+<div id="siteHeader"></div>
+<section class="hero"><div class="heroBg"></div><div class="wrap heroIn">
+ <span class="pill" data-i18n="h_pill"></span>
+ <h1 data-i18n="h_title"></h1><p data-i18n="h_text"></p>
+ <div class="heroBtns"><a class="btn light" href="products.html" data-i18n="h_cta1"></a><a class="btn ghost" data-tel data-i18n="h_cta2"></a></div>
+</div></section>
+<section class="stats"><div class="wrap"><div class="statGrid">
+ <div class="stat"><div class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div><b data-i18n="s1a"></b><span data-i18n="s1b"></span></div></div>
+ <div class="stat"><div class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10.5 20.5 3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7z"/><path d="m8.5 8.5 7 7"/></svg></div><div><b data-i18n="s2a"></b><span data-i18n="s2b"></span></div></div>
+ <div class="stat"><div class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b data-i18n="s3a"></b><span data-i18n="s3b"></span></div></div>
+</div></div></section>
+
+<section class="sec" id="all"><div class="wrap">
+ <div class="allBand"><div><span class="eb" data-i18n="all_eb"></span><h2 data-i18n="all_t"></h2><p data-i18n="all_p"></p></div><a class="btn light" href="products.html" data-i18n="all_btn"></a></div>
+ <div class="sh"><div><h2 data-i18n="by_cat" style="font-size:26px"></h2></div></div>
+ <div class="catGrid" id="catGrid"></div>
+</div></section>
+
+<section class="sec alt" id="actives"><div class="wrap">
+ <div class="sh"><div><span class="eb" data-i18n="act_eb"></span><h2 data-i18n="act_t"></h2><p data-i18n="act_p"></p></div></div>
+ <div class="tabsLbl" data-i18n="act_g1"></div><div class="tabs" id="tabs1"></div>
+ <div class="tabsLbl" data-i18n="act_g2"></div><div class="tabs" id="tabs2"></div>
+ <div class="tabHead"><h3 id="tabTitle"></h3><a class="link" id="tabAll" href="#"></a></div>
+ <div class="pGrid" id="actGrid"></div>
+</div></section>
+
+<section class="sec" id="new"><div class="wrap">
+ <div class="sh"><div><span class="eb" data-i18n="new_eb"></span><h2 data-i18n="new_t"></h2><p data-i18n="new_p"></p></div><a class="link" href="products.html?new=1" data-i18n="view_all"></a></div>
+ <div class="pGrid" id="newGrid"></div>
+</div></section>
+
+<section class="sec alt" id="skin"><div class="wrap">
+ <div class="skinBand"><div><span class="eb" data-i18n="skin_eb"></span><h3 data-i18n="skin_t"></h3><p data-i18n="skin_p"></p><a class="btn primary" href="products.html?cat=skin" data-i18n="skin_btn"></a></div><div class="collage" id="collage"></div></div>
+ <div class="pGrid" id="skinGrid"></div>
+</div></section>
+
+
+<section class="sec rxSection" id="prescription"><div class="wrap"><div class="rxCard">
+ <div class="rxCopy"><span class="eb">خدمة مريحة من Farida Farmacy</span><h2>روشتك علينا 💜</h2><p>ارفعي صورة الروشتة أو ملف PDF، وفريق الصيدلية هيراجعها ويتواصل معاكي لتأكيد التفاصيل وتجهيز الطلب.</p><div class="rxPoints"><span>✓ صورة أو PDF</span><span>✓ مراجعة من فريق الصيدلية</span><span>✓ تأكيد الطلب قبل التجهيز</span></div><a class="rxPhone" href="tel:01019791559">للتواصل: 01019791559</a></div>
+ <form class="rxForm" id="prescriptionForm"><label>الاسم بالكامل<input name="customerName" type="text" autocomplete="name" required maxlength="100" placeholder="اكتبي اسمك"></label><label>رقم الموبايل<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="01[0-9]{9}" maxlength="11" placeholder="01xxxxxxxxx"></label><label>العنوان (اختياري)<input name="address" type="text" maxlength="220" placeholder="المنطقة والشارع"></label><label class="rxUpload" for="prescriptionFile"><span class="rxUploadIcon">＋</span><b>اختاري صورة الروشتة أو PDF</b><small id="rxFileName">JPG أو PNG أو WEBP أو PDF — بحد أقصى 10MB</small><input id="prescriptionFile" name="prescription" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" required></label><label class="rxConsent"><input type="checkbox" required><span>أوافق على إرسال بيانات التواصل والروشتة للصيدلية لمراجعة الطلب والتواصل معي.</span></label><input class="rxTrap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn primary" id="rxSubmit" type="submit">إرسال الروشتة وتجهيز الأوردر</button><p class="rxStatus" id="rxStatus" role="status" aria-live="polite"></p><small class="rxPrivacy">الروشتة تحتوي على بيانات صحية؛ أرسليها فقط إذا كنتِ مخوّلة بمشاركتها. لا يتم تأكيد الطلب أو صرف الدواء إلا بعد مراجعة الصيدلي.</small></form>
+</div></div></section>
+<div id="siteFooter"></div>
+<script src="js/config.js"></script><script src="js/products-data.js"></script><script src="js/common.js"></script><script src="js/home.js"></script><script src="js/prescription.js"></script>
+</body></html>
